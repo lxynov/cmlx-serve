@@ -1,0 +1,84 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+CMakeUserPresets.json
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+Testing/
+_deps/
+compile_commands.json
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# Compiled Object files
+*.o
+*.obj
+*.ko
+*.elf
+*.d
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.a
+*.lib
+*.la
+*.lo
+*.so
+*.so.*
+*.dylib
+
+# Debug symbols & Profiling / Coverage
+*.dSYM/
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+*.gcov
+
+# Metal shaders
+*.air
+*.metallib
+
+# LLM models & weights
+models/
+*.safetensors
+*.gguf
+*.npz
+*.mlmodel
+*.mlpackage/
+
+# IDEs & Editors
+.idea/
+.junie/
+.vscode/
+.clangd/
+.cache/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Environment & Logs
+.env
+.env.*
+*.log
