@@ -1,6 +1,7 @@
 # cmlx-serve
 
-A local LLM inference server written purely in C++ for macOS.
+A local LLM inference server written purely in C++ for macOS. **C++ is all you need.**
+
 
 ## Build and test
 
